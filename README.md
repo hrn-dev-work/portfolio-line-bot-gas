@@ -98,7 +98,7 @@ npm test
 
 1. [LINE公式アカウント](https://entry.line.biz/start/jp/) を無料で作る（作品用のLINEアカウントで。アカウント名は架空の店名）
 2. [LINE Official Account Manager](https://manager.line.biz/) の「設定」→「Messaging API」で、Messaging API を使えるようにする
-3. 同じく「設定」→「応答設定」で、**応答メッセージをオフ**、**Webhookをオン** にする（オンのままだと、自動の返事が二重に出ます）
+3. 同じく「設定」→「応答設定」で、**応答メッセージをオフ** にする（オンのままだと、自動の返事が二重に出ます）。Webhookのオンは、URLを保存したあと（手順10）でないとできません
 4. [LINE Developers](https://developers.line.biz/console/) でチャネルを開き、「Messaging API設定」で **チャネルアクセストークン（長期）** を発行する
 
 **準備（Google）**
@@ -111,7 +111,7 @@ npm test
 **公開とWebhookの設定**
 
 9. Apps Script の「デプロイ」→「新しいデプロイ」→ 種類「ウェブアプリ」、次のユーザーとして実行「自分」、アクセスできるユーザー「全員」でデプロイし、ウェブアプリのURLをコピーする
-10. LINE Developers の「Messaging API設定」→「Webhook URL」に貼って保存し、「Webhookの利用」をオンにする
+10. LINE Official Account Manager の「設定」→「Messaging API」→「Webhook URL」に貼って保存し、「応答設定」で **Webhookをオン** にする（LINE Developers の「Messaging API設定」から設定してもよい）
 11. スマホでアカウントを友だち追加し、「メニュー」「駐車場ありますか」「予約」と送ってみる
 
 **下のメニュー（リッチメニュー）**

@@ -98,7 +98,7 @@ npm test
 
 1. Create a free [LINE Official Account](https://entry.line.biz/start/jp/) (with a test LINE account; use a fictional shop name)
 2. In [LINE Official Account Manager](https://manager.line.biz/), "Settings" → "Messaging API", enable the Messaging API
-3. In "Settings" → "Response settings", turn **auto-reply messages off** and **Webhook on** (otherwise replies appear twice)
+3. In "Settings" → "Response settings", turn **auto-reply messages off** (otherwise replies appear twice). Webhook can be turned on only after the URL is saved (step 10)
 4. In the [LINE Developers console](https://developers.line.biz/console/), open the channel and issue a **long-lived channel access token** under "Messaging API"
 
 **Google setup**
@@ -111,7 +111,7 @@ npm test
 **Deploy and connect the webhook**
 
 9. "Deploy" → "New deployment" → type "Web app", execute as "Me", access "Anyone". Copy the web app URL
-10. In LINE Developers, "Messaging API" → "Webhook URL", paste it, save, and turn on "Use webhook"
+10. In LINE Official Account Manager, "Settings" → "Messaging API" → "Webhook URL", paste it and save, then turn **Webhook on** in "Response settings" (LINE Developers "Messaging API" tab works too)
 11. Add the account as a friend on your phone and send "メニュー", "駐車場ありますか", and "予約"
 
 **Bottom menu (rich menu)**
