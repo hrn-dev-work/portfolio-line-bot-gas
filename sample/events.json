@@ -1,0 +1,46 @@
+{
+  "follow": {
+    "type": "follow",
+    "webhookEventId": "01SAMPLEFOLLOW000000000000",
+    "replyToken": "sample-reply-token",
+    "source": { "type": "user", "userId": "Usample00000000000000000000000000" },
+    "timestamp": 1797800000000,
+    "mode": "active"
+  },
+  "text": {
+    "type": "message",
+    "webhookEventId": "01SAMPLETEXT00000000000000",
+    "deliveryContext": { "isRedelivery": false },
+    "replyToken": "sample-reply-token",
+    "source": { "type": "user", "userId": "Usample00000000000000000000000000" },
+    "timestamp": 1797800000000,
+    "mode": "active",
+    "message": { "id": "100001", "type": "text", "text": "メニュー" }
+  },
+  "postback": {
+    "type": "postback",
+    "webhookEventId": "01SAMPLEPOSTBACK0000000000",
+    "deliveryContext": { "isRedelivery": false },
+    "replyToken": "sample-reply-token",
+    "source": { "type": "user", "userId": "Usample00000000000000000000000000" },
+    "timestamp": 1797800000000,
+    "mode": "active",
+    "postback": { "data": "a=date&v=2026-12-21" }
+  },
+  "sticker": {
+    "type": "message",
+    "webhookEventId": "01SAMPLESTICKER00000000000",
+    "replyToken": "sample-reply-token",
+    "source": { "type": "user", "userId": "Usample00000000000000000000000000" },
+    "timestamp": 1797800000000,
+    "mode": "active",
+    "message": { "id": "100002", "type": "sticker", "packageId": "1", "stickerId": "1" }
+  },
+  "unfollow": {
+    "type": "unfollow",
+    "webhookEventId": "01SAMPLEUNFOLLOW0000000000",
+    "source": { "type": "user", "userId": "Usample00000000000000000000000000" },
+    "timestamp": 1797800000000,
+    "mode": "active"
+  }
+}
