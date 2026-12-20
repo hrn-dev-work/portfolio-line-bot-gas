@@ -9,7 +9,14 @@ It is a sample for small shops that answer the same questions on LINE every day,
 
 Every answer is a **reply message (Reply API)**, so it uses none of the free plan's message quota.
 
-<!-- Screenshots: chat (instant FAQ answer), reservation flow (buttons), reservation sheet (added after testing on a phone) -->
+| Instant FAQ answers, hand-off for the rest | Booking with buttons (date → time → party size → confirm) |
+|---|---|
+| <img src="docs/screenshots/1-faq.png" width="360" alt="Chat: parking question answered instantly, private-booking request handed to staff"> | <img src="docs/screenshots/2-reservation.png" width="360" alt="Chat: date, time and party size chosen with buttons, reservation number returned"> |
+
+"予約" (reservations) sheet with no name or LINE ID, and "要対応" (needs follow-up) sheet with the phone number masked as `***`:
+
+<img src="docs/screenshots/3-sheet.png" width="560" alt="Reservation sheet with number, date, time and party size"><br>
+<img src="docs/screenshots/4-handoff.png" width="360" alt="Follow-up sheet with the phone number masked">
 
 ## Who it is for
 

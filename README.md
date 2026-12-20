@@ -9,7 +9,14 @@
 
 返事はすべて **応答メッセージ（Reply API）** なので、LINEの無料プランの通数を使いません。
 
-<!-- 画像：①トーク画面（FAQに即答）②予約の流れ（ボタン）③予約シート（スマホで動かしてから追加） -->
+| よくある質問に即答・答えられないものは折り返し | ボタンで予約（日付 → 時間 → 人数 → 確認） |
+|---|---|
+| <img src="docs/screenshots/1-faq.png" width="360" alt="駐車場の質問に即答し、貸切の相談は折り返しにしたトーク画面"> | <img src="docs/screenshots/2-reservation.png" width="360" alt="ボタンで日付・時間・人数を選んで予約番号が出たトーク画面"> |
+
+「予約」シート（名前やLINEのIDは残さない）と、「要対応」シート（電話番号は `***` に伏せる）：
+
+<img src="docs/screenshots/3-sheet.png" width="560" alt="予約シートに予約番号・日付・時間・人数が記録された画面"><br>
+<img src="docs/screenshots/4-handoff.png" width="360" alt="要対応シートに電話番号を伏せた問い合わせが記録された画面">
 
 ## 誰向けか
 
